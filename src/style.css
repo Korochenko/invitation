@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background-color: #800020;
+  border-radius: 7%;
+  width: 250px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 15px;
+}
+
+.container__header {
+  width: 100%;
+}
+
+.top__img {
+  width: 100%;
+  height: auto;
+  border-radius: 7%;
+  object-fit: cover;
+}
+
+.container__bottom {
+  background-color: rgb(204, 204, 128);
+  border-radius: 15%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 10px;
+  gap: 12px;
+}
+
+.text {
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.button__read {
+  padding: 10px 15px;
+  border-radius: 10%;
+  border: none;
+  background-color: #b48a27;
+}
+
+.buttons__group {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  justify-content: center;
+}
+
+.button__yes,
+.button__no {
+  padding: 10px 15px;
+  border-radius: 10%;
+  border: none;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.button__yes {
+  background-color: #2ed573;
+  color: white;
+}
+
+.button__no {
+  background-color: #ff4757;
+  color: white;
+}
+
+.button__no.runaway {
+  position: fixed;
+  z-index: 9999;
+  transition: all 0.3s ease-out;
+}
